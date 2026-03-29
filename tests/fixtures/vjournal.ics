@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Test//Journal//EN
+CALSCALE:GREGORIAN
+BEGIN:VJOURNAL
+UID:journal-2024-03-15@example.com
+DTSTAMP:20240315T180000Z
+DTSTART;VALUE=DATE:20240315
+SUMMARY:Sprint 12 Retrospective Notes
+DESCRIPTION:Key outcomes from the Sprint 12 retrospective:\n\nWhat went well
+ :\n- CI/CD pipeline fully automated\n- Zero critical bugs in release\n\nWha
+ t to improve:\n- Better estimation for database tasks\n- More pair programmi
+ ng sessions\n\nAction items:\n- Setup knowledge base (Owner: Dev Lead)\n- Sc
+ hedule architecture review (Owner: CTO)
+STATUS:FINAL
+CLASS:PRIVATE
+CATEGORIES:Sprint,Retrospective
+SEQUENCE:0
+CREATED:20240315T180000Z
+LAST-MODIFIED:20240315T193000Z
+END:VJOURNAL
+BEGIN:VJOURNAL
+UID:journal-2024-03-08@example.com
+DTSTAMP:20240308T170000Z
+DTSTART;VALUE=DATE:20240308
+SUMMARY:Team Onboarding Notes
+DESCRIPTION:New team member onboarded successfully.\nCompleted:\n- Access set
+ up for all systems\n- Introduction to codebase\n- First task assigned
+STATUS:FINAL
+CLASS:CONFIDENTIAL
+CATEGORIES:HR,Onboarding
+END:VJOURNAL
+BEGIN:VJOURNAL
+UID:journal-draft@example.com
+DTSTAMP:20240320T090000Z
+DTSTART;VALUE=DATE:20240320
+SUMMARY:Q1 Release Notes (Draft)
+DESCRIPTION:Work in progress - collecting items for Q1 release notes.
+STATUS:DRAFT
+CLASS:PRIVATE
+END:VJOURNAL
+END:VCALENDAR
